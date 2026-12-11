@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a new capability or improvement for DataM8.
+type: Feature
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: components
+    attributes:
+      label: Affected components
+      multiple: true
+      options:
+        - Frontend
+        - CLI and generator
+        - Metadata model
+        - Sample solution and target platform
+        - Installer
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and use case
+      description: Describe the work you are trying to do and where DataM8 falls short today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe what should be possible. If you have a proposed solution, include it here.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Workarounds and examples
+      description: Include relevant links or examples with confidential information removed.

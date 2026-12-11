@@ -1,30 +1,46 @@
 name: Bug report
-description: Report a reproducible DataM8 v2 problem
-title: "[Bug]: "
+description: Report a DataM8 problem and describe how to reproduce it.
+type: Bug
+labels: [bug]
 body:
   - type: dropdown
     id: component
     attributes:
-      label: Component
-      options: [Frontend, CLI/backend, Schema, Sample/target, Documentation, Cross-component]
+      label: Affected component
+      options:
+        - Frontend
+        - CLI and generator
+        - Metadata model
+        - Sample solution and target platform
+        - Installer
+        - Cross-component
+        - Not sure
     validations:
       required: true
   - type: textarea
     id: versions
     attributes:
       label: Versions and environment
-      description: Frontend, backend, schema and sample tags/commits; desktop or browser; OS/architecture.
+      description: Include the affected component versions, tags or commits. Add the operating system, target platform and whether you used the desktop app, browser or CLI if relevant.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Reproduction, expected result and actual result
-      description: Use disposable data. Include sanitized errors; keep tokens and private solution contents out of this report.
+      label: What happened and how can we reproduce it?
+      description: Describe the smallest steps you know, using sample or sanitized data. Include what you expected and what actually happened.
+      placeholder: |
+        Steps to reproduce
+        1.
+        2.
+
+        Expected behavior
+
+        Actual behavior
     validations:
       required: true
   - type: textarea
-    id: documentation
+    id: context
     attributes:
-      label: Affected documentation or screenshots
-      description: Link the page and version you followed, if applicable.
+      label: Logs, screenshots and documentation links
+      description: Include relevant excerpts or links with credentials, personal data and private solution content removed.
