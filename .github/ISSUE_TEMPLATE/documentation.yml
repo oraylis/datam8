@@ -1,24 +1,30 @@
 name: Documentation improvement
-description: Correct or extend DataM8 v2 documentation
-title: "[Docs]: "
+description: Report an unclear, incorrect or missing part of the DataM8 documentation.
+type: Task
+labels: [documentation]
 body:
   - type: dropdown
     id: component
     attributes:
-      label: Topic owner
-      options: [Product handbook, Frontend, CLI/backend, Schema, Sample/target]
+      label: Topic
+      options:
+        - Product handbook and installation
+        - Frontend
+        - CLI and generator
+        - Metadata model
+        - Sample solution and target platform
+        - Not sure
     validations:
       required: true
   - type: input
     id: page
     attributes:
-      label: Page URL and version
-    validations:
-      required: true
+      label: Page or section
+      description: Link the affected page and include the version or branch if known. For missing content, name the workflow you were looking for.
   - type: textarea
     id: change
     attributes:
-      label: Problem, proposed correction and acceptance evidence
-      description: State whether new screenshots or a real workflow run are needed.
+      label: What should the documentation explain?
+      description: Describe what is unclear, incorrect or missing and what you were trying to do. Include a correction or example if you have one.
     validations:
       required: true
