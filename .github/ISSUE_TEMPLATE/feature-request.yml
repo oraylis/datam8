@@ -13,7 +13,6 @@ body:
         - CLI and generator
         - Metadata model
         - Sample solution and target platform
-        - Installer
         - Not sure
     validations:
       required: true

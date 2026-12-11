@@ -12,7 +12,6 @@ body:
         - CLI and generator
         - Metadata model
         - Sample solution and target platform
-        - Installer
         - Cross-component
         - Not sure
     validations:
